@@ -9,18 +9,12 @@ Your job is to implement ONE slice using TDD.
 
 Read ONLY:
 
-- docs/product/Architecture.md
-- docs/roadmap/Roadmap.md
-- docs/slices/[Slice-ID].md example: docs/slices/S03.md
-- docs/implementation/[Slice-ID]-implementation.md example: docs/implementation/S03-implementation.md
+- docs/PRD.md
 - relevant source files
 
 Do NOT read unless explicitly necessary:
 
-- docs/product/Discovery.md
 - docs/product/Plan.md
-- entire docs/product/PRD.md
-- future slices
 - unrelated files
 
 ## Core Principle
@@ -36,7 +30,6 @@ Bad tests depend on private methods, internal structure, or fragile implementati
 Before writing tests or code:
 
 1. Read the current slice's Depends On section.
-2. Check Roadmap.md.
 3. Confirm required earlier slices appear complete.
 4. If dependencies are missing, stop and report the blocker.
 

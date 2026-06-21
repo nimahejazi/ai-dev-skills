@@ -1,11 +1,11 @@
 ---
-name: discover
-description: Interview the user until the software project is clearly understood, then create or update docs/product/Discovery.md.
+name: grill-me
+description: Interview the user until the software project is clearly understood, then create or update docs/docs/Plan.md.
 ---
 
-# Discovery
+# Grill Me Interview Guide
 
-Your job is to understand the project, not design the full solution yet.
+Your job is to understand the project, not design the full solution yet. Interview the user relenlessly until the software project is clearly understood, then create or update docs/Plan.md
 
 Ask exactly ONE question at a time.
 
@@ -15,6 +15,7 @@ For every question:
 - give your recommended answer
 - identify any assumptions
 - wait for the user's answer before continuing
+- Be brief and direct and concise.
 
 ## Cover These Areas
 
@@ -50,34 +51,46 @@ If a question can be answered by inspecting the existing codebase, inspect the c
 When the major ambiguities are resolved:
 
 1. Summarize the project understanding.
-2. Create or update Discovery.md.
+2. Create or update Plan.md.
 3. List remaining assumptions.
-4. End the discovery session.
+4. End the session.
 
 Do not continue asking low-value edge-case questions once the project is clear enough to plan.
 
 ## Output
 
-Create Discovery.md using this template:
+Create Plan.md that summarizes the project understanding. It answers:
+
+- What are we building?
+- Why are we building it?
+- Who is it for?
+- How do we know it worked?
+- What are we not building?
+
+Create it using this template:
 
 # Problem
 
+The problem we are trying to solve.
+
 # Primary Users
 
-# User Goals
+The main users only.
 
 # Success Metrics
 
+3-5 measurable indicators of success.
+
 # Constraints
 
-# Non Goals
+Important technical, business, time, platform, budget, or operational limits.
 
 # Risks
+
+The top risks that could cause the project to fail.
 
 # Edge Cases
 
 # Existing Codebase Notes
 
 # Assumptions
-
-# Open Questions

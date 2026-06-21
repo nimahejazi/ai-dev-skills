@@ -1,27 +1,23 @@
 ---
 name: prd
-description: Create a lean product requirements document from docs/product/Plan.md.
+description: Create a lean product requirements document from docs/Plan.md.
 ---
 
 # Lean PRD
 
-Read docs/product/Plan.md.
+Read docs/Plan.md.
 
-Create docs/product/PRD.md.
+Create docs/PRD.md.
 
-The PRD defines WHAT the product must do.
-
-It should not define HOW the code should be implemented.
+The PRD defines WHAT the product must do. It should not define HOW the code should be implemented.
 
 ## Rules
 
-- Maximum 3 pages.
 - No code.
 - No file paths.
 - No database schema.
 - No API contracts unless absolutely necessary.
 - No implementation tasks.
-- Requirements must describe observable behavior.
 - Keep it lean enough that it can later be converted into small vertical slices.
 
 ## Output
@@ -55,7 +51,3 @@ Things this PRD does not cover.
 # Assumptions
 
 Assumptions that affect requirements.
-
-# Open Questions
-
-Only include questions that block slicing or architecture.
